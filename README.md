@@ -114,6 +114,7 @@ private-arabic-local-rag/
 │   └── academy_overview_en.md # Sample English Learn AI Academy overview
 ├── tests/
 │   └── test_rag.py            # Automated unittest suite
+├── SKILL.md                   # Standard AI Agent Skill spec (Claude Code / Cursor / Codex / Agensi.io)
 ├── Dockerfile
 ├── docker-compose.yml         # FastAPI + Ollama + Qdrant stack
 ├── requirements.txt
@@ -122,13 +123,29 @@ private-arabic-local-rag/
 
 ---
 
+## 🤖 Use as an AI Agent Skill (`SKILL.md`)
+
+This repository ships with a standard [`SKILL.md`](SKILL.md) definition compatible with **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, and **Agensi.io**.
+
+```bash
+# Install into your local skills directory
+git clone https://github.com/madonamero8-ship-it/private-arabic-local-rag.git \
+  ~/.claude/skills/private-arabic-local-rag
+```
+
+Agents reading [`SKILL.md`](SKILL.md) know how to bootstrap the on-premise FastAPI + Ollama + Qdrant stack, ingest private Arabic/English documents via `POST /ingest`, query with strict citation checks via `POST /query`, and honor zero-cloud-leakage guardrails.
+
+---
+
 ## 👨‍🏫 Author & Maintainer / المطور والجهة الداعمة
 
-**Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
+**Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
 **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
 
-- 📚 **Local LLMs & Private RAG Curriculum:** [https://tantajobs.com/curricula/local-llms-rag](https://tantajobs.com/curricula/local-llms-rag)
 - 🌐 **Official Website:** [https://tantajobs.com](https://tantajobs.com)
+- 🧩 **Projects Portfolio:** [https://tantajobs.com/projects](https://tantajobs.com/projects)
+- 📺 **YouTube (Learn AI Academy Arabic):** [https://www.youtube.com/@LearnAIAcademyAr](https://www.youtube.com/@LearnAIAcademyAr)
+- 📚 **Local LLMs & Private RAG Curriculum:** [https://tantajobs.com/curricula/local-llms-rag](https://tantajobs.com/curricula/local-llms-rag)
 - 🏢 **Enterprise On-Premise AI Consulting:** [https://tantajobs.com/services](https://tantajobs.com/services)
 - 💬 **International WhatsApp:** [+20 109 803 0332](https://wa.me/201098030332)
 - 💼 **LinkedIn (Personal):** [https://www.linkedin.com/in/ibrahim-elghazaly-ai/](https://www.linkedin.com/in/ibrahim-elghazaly-ai/)
